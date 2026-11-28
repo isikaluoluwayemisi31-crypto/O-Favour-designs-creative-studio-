@@ -21,5 +21,5 @@ Educational content designs
 Business and event graphics
 Contact
 I am open to internship opportunities, freelance projects, and creative collaborations.
-Email: isikaluoluwayemisi31@gmail.com
+Email: yemisiisikalu@gmail.com 
 Thank you for visiting my portfolio.
