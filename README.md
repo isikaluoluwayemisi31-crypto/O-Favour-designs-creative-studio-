@@ -1,4 +1,4 @@
-O-Favour Designs Creative Studio
+O-Favour Creative Studio
 Welcome to my creative portfolio.
 I’m a Graphic and Motion Designer who enjoys creating simple, clean, and engaging designs that help brands, businesses, and individuals stand out. I love turning ideas into visuals that are attractive, meaningful, and easy to understand.
 What I Do
